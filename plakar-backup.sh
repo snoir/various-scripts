@@ -9,7 +9,8 @@
 set -eu
 
 usage() {
-	echo "Usage: $0 <backup|cmd plakar_cmd>"
+	echo "Usage: $0 <backup|cmd plakar_cmd>" >&2
+	exit 1
 }
 
 backup() {
